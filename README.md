@@ -9,7 +9,7 @@
 <br/>
 
 [![Location](https://img.shields.io/badge/📍_Riyadh-Saudi_Arabia-0A66C2?style=for-the-badge&labelColor=0d1117)](.)
-[![Email](https://img.shields.io/badge/✉️_Email-rahaf.ryi%40gmail.com-0A66C2?style=for-the-badge&labelColor=0d1117)](mailto:rahaf.ryi@gmail.com)
+[![Email](https://img.shields.io/badge/✉️_Email-rahafauii%40gmail.com-0A66C2?style=for-the-badge&labelColor=0d1117)](mailto:rahafauii@gmail.com)
 [![Phone](https://img.shields.io/badge/📞_Phone-%2B966_50_178_0242-0A66C2?style=for-the-badge&labelColor=0d1117)](.)
 
 </div>
