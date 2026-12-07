@@ -50,7 +50,7 @@ achievements:
 PNU RIYADH          IMSIU RIYADH                  ONGOING
 Computer            Diploma in                    Continuous
 Programming         Cybersecurity                 Growth
-Graduated 2024      GPA: 4.81 / 5.00               & Research
+Graduated 2024      GPA: 4.72 / 5.00               & Research
 ```
 
 </div>
